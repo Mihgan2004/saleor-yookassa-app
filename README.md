@@ -1,0 +1,1 @@
+# Saleor YooKassa Payment App
